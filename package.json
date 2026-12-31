@@ -2,9 +2,10 @@
   "name": "backendyt",
   "version": "1.0.0",
   "description": "a YT backend project",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon src/index.js"
   },
   "keywords": [
     "javascript",
@@ -12,5 +13,11 @@
     "YT"
   ],
   "author": "Shivanshu Mishra",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.15"
+  }
 }
